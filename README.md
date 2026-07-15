@@ -1,9 +1,9 @@
-## Bonjour 👋
-* 👩‍💻 Je suis actuellement en [Master 2 ISICG (Informatique, Synthèse d’Images et Conception Graphique) 📍 à la Faculté des Sciences et Techniques de Limoges ](https://www.sciences.unilim.fr/informatique/master-informatique-isicg/). 
-* 🤝 Je suis à la recherche d'un stage de fin d'études 4 à 6 mois à partir de Février 2026 dans les domaines suivants :  rendu et simulation numérique, moteurs temps réel, programmation GPU et je suis également ouverte à des sujets en lien avec la fabrication additive, la reconstruction 3D ou la vision par ordinateur !
+## Bonjour 
+* Je suis actuellement en [Master 2 ISICG (Informatique, Synthèse d’Images et Conception Graphique) 📍 à la Faculté des Sciences et Techniques de Limoges ](https://www.sciences.unilim.fr/informatique/master-informatique-isicg/). 
+
 * 🌱 En 2024, j'ai obtenu mon diplôme de [Licence informatique 📍 à l'Université Claude Bernard Lyon 1](http://licence-info.univ-lyon1.fr/LICENCE/Documents/plaquette_L_info.pdf)
 
-## 👩🏻‍💻 Panorama de mes Connaissances en Informatique Graphique 👩🏻‍💻
+## 👩🏻‍💻 Panorama de mes Connaissances en Informatique Graphique 
 
 <table>
   <thead>
@@ -79,13 +79,16 @@ Fondamentaux des mathématiques 1 & 2, Statistiques pour l'informatique.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manita-mao) 
 
 # 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=Joceima&theme=shadow_green&hide_border=false)<br/>
-
+![](https://github-readme-stats.shion.dev/api?username=Joceima&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Joceima&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Joceima&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Joceima&icon=0&color=10)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=Joceima&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+[![](https://visitcount.itsvg.in/api?id=Joceima&icon=0&color=10)](https://visitcount.itsvg.in)
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
